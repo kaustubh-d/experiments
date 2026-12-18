@@ -1,0 +1,118 @@
+{
+  "_comment": "Sample data shaped like Jira Server/DC REST v2 responses. 'tasks' maps an EPIC key to the status names of its tasks.",
+  "fields": [
+    {"id": "summary", "name": "Summary"},
+    {"id": "duedate", "name": "Due Date"},
+    {"id": "customfield_10100", "name": "Start date"},
+    {"id": "customfield_10101", "name": "Actual start"},
+    {"id": "customfield_10102", "name": "Actual end"}
+  ],
+  "epics": [
+    {
+      "key": "PAY-100",
+      "fields": {
+        "summary": "Payments revamp (in progress, started late)",
+        "labels": ["release-1"],
+        "created": "2026-09-20T10:15:00.000+0530",
+        "customfield_10100": "2026-10-01",
+        "duedate": "2027-01-15",
+        "customfield_10101": "2026-10-12",
+        "customfield_10102": null
+      }
+    },
+    {
+      "key": "API-250",
+      "fields": {
+        "summary": "Public API v3 (finished late)",
+        "labels": ["release-1"],
+        "created": "2026-08-20T09:30:00.000+0530",
+        "customfield_10100": "2026-09-01",
+        "duedate": "2026-10-31",
+        "customfield_10101": "2026-09-08",
+        "customfield_10102": "2026-11-14"
+      }
+    },
+    {
+      "key": "SRCH-200",
+      "fields": {
+        "summary": "Search relevance (in progress, on schedule)",
+        "labels": ["roadmap"],
+        "created": "2026-10-05T09:00:00.000+0530",
+        "customfield_10100": "2026-11-15",
+        "duedate": "2027-02-28",
+        "customfield_10101": "2026-11-15",
+        "customfield_10102": null
+      }
+    },
+    {
+      "key": "MOB-300",
+      "fields": {
+        "summary": "Mobile app v2 (no planned dates)",
+        "labels": ["roadmap"],
+        "created": "2026-09-10T08:30:00.000+0530",
+        "customfield_10100": null,
+        "duedate": null,
+        "customfield_10101": "2026-09-15",
+        "customfield_10102": null
+      }
+    },
+    {
+      "key": "DATA-400",
+      "fields": {
+        "summary": "Data platform migration (planned end before start)",
+        "labels": ["release-1", "roadmap"],
+        "created": "2026-08-01T11:00:00.000+0530",
+        "customfield_10100": "2026-12-01",
+        "duedate": "2026-06-01",
+        "customfield_10101": "2026-11-20",
+        "customfield_10102": "2026-12-08"
+      }
+    },
+    {
+      "key": "SEC-500",
+      "fields": {
+        "summary": "Security hardening (planned start only, not started)",
+        "labels": ["release-1"],
+        "created": "2026-10-20T14:00:00.000+0530",
+        "customfield_10100": "2026-11-01",
+        "duedate": null,
+        "customfield_10101": null,
+        "customfield_10102": null
+      }
+    },
+    {
+      "key": "DOC-600",
+      "fields": {
+        "summary": "Docs portal (no tasks, not started)",
+        "labels": ["release-1"],
+        "created": "2026-11-25T16:45:00.000+0530",
+        "customfield_10100": "2026-12-15",
+        "duedate": "2027-01-31",
+        "customfield_10101": null,
+        "customfield_10102": null
+      }
+    },
+    {
+      "key": "OLD-700",
+      "fields": {
+        "summary": "Unrelated epic (filtered out by label)",
+        "labels": ["archive"],
+        "created": "2025-01-10T10:00:00.000+0530",
+        "customfield_10100": "2025-01-15",
+        "duedate": "2025-03-15",
+        "customfield_10101": "2025-01-20",
+        "customfield_10102": "2025-03-10"
+      }
+    }
+  ],
+  "tasks": {
+    "PAY-100": ["Done", "Done", "Completed", "Done", "In Progress", "In Progress", "In Review", "To Do", "To Do", "Blocked"],
+    "API-250": ["Done", "Done", "Done", "Completed", "Done", "Done", "Completed", "Done", "Done"],
+    "SRCH-200": ["Done", "Completed", "Done", "done", "Done", "Completed", "In Progress", "To Do"],
+    "MOB-300": ["Done", "Done", "Completed", "In Progress", "In Progress", "In Progress", "To Do", "To Do", "To Do", "To Do", "To Do", "To Do"],
+    "DATA-400": ["Done", "Done", "Done", "Completed", "Completed", "Done"],
+    "SEC-500": ["To Do", "To Do", "In Progress", "To Do", "To Do"],
+    "DOC-600": [],
+    "OLD-700": ["Done", "Done"]
+  }
+}
